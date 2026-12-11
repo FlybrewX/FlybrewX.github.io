@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Featherfall</title>
+<meta name="description" content="Featherfall is a cozy physics puzzle game. Place feathers, drop the egg, hatch the chick. Coming soon to iPhone and Android.">
+<meta property="og:title" content="Featherfall">
+<meta property="og:description" content="Place feathers, drop the egg, hatch the chick. 100 levels, 10 worlds, 10 feathers.">
+<meta property="og:image" content="img/featherfall-loft-drop.jpg">
+<link rel="icon" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Inter:wght@400;600&display=swap">
+<style>
+  /* One centred column: the hen's world first (icon, name, art), then the facts, then the small print. */
+  :root {
+    --sky: #FBE3CC;
+    --paper: #FFF8EE;
+    --ink: #4A3328;
+    --muted: #7A6355;
+    --drop: #F2704E;
+    --leaf: #7FB069;
+    --display: "Baloo 2", "Trebuchet MS", system-ui, sans-serif;
+    --body: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: linear-gradient(var(--sky), var(--paper) 520px);
+    color: var(--ink);
+    font: 17px/1.6 var(--body);
+    padding: max(32px, env(safe-area-inset-top)) max(16px, env(safe-area-inset-right)) max(40px, env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left));
+  }
+  main { max-width: 640px; margin: 0 auto; display: grid; gap: 28px; justify-items: center; text-align: center; }
+  .icon { width: 96px; height: 96px; border-radius: 24px; border: 3px solid var(--ink); box-shadow: 0 5px 0 var(--ink); }
+  h1 { font: 800 clamp(3rem, 12vw, 4.6rem)/1 var(--display); margin: 0; letter-spacing: 0.01em; }
+  .tagline { font-size: 1.2rem; margin: 0; max-width: 32ch; text-wrap: balance; }
+  .art { width: 100%; max-width: 480px; border-radius: 22px; border: 3px solid var(--ink); box-shadow: 0 6px 0 var(--ink); }
+  .soon { font: 800 1.35rem var(--display); background: var(--drop); color: #fff; border: 3px solid var(--ink); border-bottom-width: 7px; border-radius: 20px; padding: 10px 24px; }
+  ul.facts { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
+  ul.facts li { background: #fff; border: 2px solid var(--ink); border-radius: 999px; padding: 4px 16px; font-weight: 600; }
+  footer { color: var(--muted); font-size: 0.95rem; display: grid; gap: 6px; }
+  a { color: var(--ink); text-underline-offset: 3px; }
+  a:focus-visible { outline: 3px solid var(--drop); outline-offset: 2px; border-radius: 4px; }
+</style>
+</head>
+<body>
+<main>
+  <img class="icon" src="img/icon.png" alt="Featherfall app icon: the hen" width="96" height="96">
+  <h1>Featherfall</h1>
+  <p class="tagline">A cozy physics puzzle. Place feathers, drop the egg, hatch the chick.</p>
+  <img class="art" src="img/featherfall-loft-drop.jpg" alt="An egg landing softly on a feather in the hay loft" width="1080" height="1350">
+  <div class="soon">Coming soon to iPhone &amp; Android</div>
+  <ul class="facts">
+    <li>100 levels</li>
+    <li>10 worlds</li>
+    <li>10 special feathers</li>
+    <li>Plays offline</li>
+  </ul>
+  <footer>
+    <div><a href="privacy/">Privacy policy</a></div>
+    <div>Contact and ad reports: <a href="mailto:flybrewx@gmail.com">flybrewx@gmail.com</a></div>
+  </footer>
+</main>
+</body>
+</html>
