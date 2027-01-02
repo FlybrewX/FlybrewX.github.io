@@ -12,7 +12,8 @@ h1,h2{font-family:M;color:#5B3522;text-wrap:balance}h1{font-size:clamp(32px,6vw,
 p{margin:0 0 14px;max-width:62ch}
 .hero{display:grid;grid-template-columns:1.1fr 1fr;gap:36px;align-items:center;padding:28px 0 20px}
 .hero>*{min-width:0}.ph{display:flex;gap:14px}.ph img{flex:1 1 0;min-width:0;width:0;height:auto;border-radius:22px;border:1px solid #E6D3BC;display:block}
-.btn{display:inline-flex;align-items:center;min-height:52px;padding:8px 26px;border-radius:26px;background:#A85A38;color:#fff;font-weight:600;text-decoration:none;margin-top:8px}
+.btn{display:inline-flex;align-items:center;min-height:52px;padding:8px 26px;border-radius:26px;background:#A85A38;color:#fff;font-weight:600;text-decoration:none;margin-top:8px;text-align:center}
+.gn{margin:8px 0 0;font-size:16px}
 details{border-top:1px solid #E6D3BC}details:last-of-type{border-bottom:1px solid #E6D3BC}
 summary{cursor:pointer;font-weight:600;padding:14px 0;min-height:48px}details p{padding-bottom:6px}
 .note{background:#F3E6D6;border-radius:18px;padding:20px 22px;margin:36px 0}.note p:last-child{margin:0}.note h2{margin-top:0;font-size:22px}
